@@ -73,6 +73,6 @@ Tom McDermott, Getting Started with ka9q radio Wideband Spectral Display, part 4
 
 # Webpages
 
-Clint (https://www.sdrutah.org/info/using_ka9q_radio.html) Good Information some out of date
+Clint, KA7OEI (https://www.sdrutah.org/info/using_ka9q_radio.html) Good Information some out of date
 
 
