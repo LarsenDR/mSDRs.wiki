@@ -41,15 +41,15 @@ Tom McDermott (https://github.com/Tom-McDermott/Miscellaneous) KA9Q-radio config
 
 
 
-#RFC
+# RFC
 
-#Meeting presentations
+# Meeting presentations
 
-##ka9q Talks
+## ka9q Talks
 
 
 
-##N5EG Talks
+## N5EG Talks
 
 Tom McDermott, Getting Started with ka9q radio part 1   (https://www.youtube.com/watch?v=3UPhhbkz0Tw)
 
@@ -59,7 +59,7 @@ Tom McDermott, Getting Started with ka9q radio Decoders wspr, ft4, ft8, part 3  
 
 Tom McDermott, Getting Started with ka9q radio Wideband Spectral Display, part 4   (https://www.youtube.com/watch?v=K5ml2SuGNSs)
 
-Webpages
+# Webpages
 
 https://www.sdrutah.org/info/using_ka9q_radio.html
 
