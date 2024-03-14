@@ -1,6 +1,6 @@
 # mSDRs Recources
 
-#Lists
+# Lists
 
 tangerinesdr@lists.tapr.org
 
@@ -8,11 +8,11 @@ hamsci@googlegroups.com
 
 https://groups.io/g/NextGenSDRs
 
-#Weekly meetings
+# Weekly meetings
 
 https://hamsci.org/telecons
 
-#Githubs
+# Githubs
 
 https://github.com/ik1xpv/BBRF103
 
