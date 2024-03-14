@@ -4,7 +4,8 @@ Welcome to the mSDRs wiki!
 
 Multi-computer networked Software Defined Radio System (mSDRs) is a connected set of hardware and software that makes a state of the art Software Defined Receiver (SDR). This name is not a clever acronym but a descriptive phrase for the radio system created.
 
-Overview The radio system uses a USB3 or greater receiver, which captures a very large full resolution IQ sample. The sample is then subsampled to extract hundreds of subsamples at specific points in the spectrum. Each can be decode using different modulations. The system is designed in components that work on these samples, that can be processed on the same computer or on many separate computers.
+## Overview 
+The radio system uses a USB3 or greater receiver, which captures a very large full resolution IQ sample. The sample is then subsampled to extract hundreds of subsamples at specific points in the spectrum. Each can be decode using different modulations. The system is designed in components that work on these samples, that can be processed on the same computer or on many separate computers.
 
 This system is design to monitor activity in the radio system as opposed to interacting with a single sample.
 
@@ -13,7 +14,8 @@ As an example, we are using the radio system to monitor to all wspr frequencies 
 ## Parts
 Antenna This radio and any depends on the quality of the Antenna. For these receivers a broad-banded wire antenna usually work the best.
 
-Hardware Receiver A number of receivers can be used with the included software. However not all the receivers are suitable for scientific use for two reasons.
+### Hardware Receiver 
+A number of receivers can be used with the included software. However not all the receivers are suitable for scientific use for two reasons.
 
 Important
 
@@ -21,19 +23,22 @@ The ionosphere interacts most strongly with VLF and HF. The software can work wi
 
 To achieve the maximum frequency accuracy, timing data must be provided to the receiver from a GNSS timing source. Crystal frequences are not sufficient.
 
-Timing tools An GNSS timing source is necessary to achieve the frequency accuracy required by the HamSci propagation science.
+### Timing tools 
+An GNSS timing source is necessary to achieve the frequency accuracy required by the HamSci propagation science.
 
-Computer This radio system run on a small Linux computer, while Raspberry Pi computer can handle smaller bandwidths, the system work best of very capable Linux computers with more that 12 or more cores.
+### Computer 
+This radio system run on a small Linux computer, while Raspberry Pi computer can handle smaller bandwidths, the system work best of very capable Linux computers with more that 12 or more cores.
 
-Software Several interacting Software project complete the receiver system
+### Software 
+Several interacting Software project complete the receiver system
 
-ka9q-radio
+* ka9q-radio
 
-wsprdaemon
+* wsprdaemon
 
-ka9q-web
+* ka9q-web
 
-FFTW
+* FFTW
 
 Important
 
