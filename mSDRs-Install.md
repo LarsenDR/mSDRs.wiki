@@ -32,4 +32,5 @@ _wsprDaemon_ [Github](https://github.com/rrobinett/wsprdaemon)
 This installs a compatible version of wsprDaemon and ka9q-radio
 
 git clone https://github.com/rrobinett/wsprdaemon
-Ask for help from Mike
+
+**Ask for help from Mike**
