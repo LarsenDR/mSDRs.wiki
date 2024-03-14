@@ -14,7 +14,8 @@ This system is design to monitor activity in the radio system as opposed to inte
 As an example, we are using the radio system to monitor to all wspr frequencies in the HF, decode the packet and upload them to a computer database for analysis.
 
 ## Parts
-Antenna This radio and any depends on the quality of the Antenna. For these receivers a broad-banded wire antenna usually work the best.
+### Antenna 
+This radio and any depends on the quality of the Antenna. For these receivers a broad-banded wire antenna usually work the best.
 
 ### Hardware Receiver 
 A number of receivers can be used with the included software. However not all the receivers are suitable for scientific use for two reasons.
