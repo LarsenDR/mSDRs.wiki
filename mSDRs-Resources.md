@@ -48,6 +48,7 @@ Tom McDermott (https://github.com/Tom-McDermott/Miscellaneous) KA9Q-radio config
 ## ka9q Talks
 https://youtu.be/kVY3E3e--_I?t=14416
 
+https://www.youtube.com/watch?v=7nhBFSGby2o
 
 ## N5EG Talks
 
