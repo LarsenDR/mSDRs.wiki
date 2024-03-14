@@ -25,13 +25,15 @@ Oskar Stella on Dave Witten's (github https://github.com/wittend/HF103-redux)
 
 Oskar Stella on Franco Venturi's (github https://github.com/fventuri/RF103)
 
-John Melton on on Franco Venturi's's (https://github.com/fventuri/ka9q-web ) A web interface for ka9q-radio by John Melton G0ORX
+John Melton on Franco Venturi's's (https://github.com/fventuri/ka9q-web ) A web interface for ka9q-radio
 
 Franco Venturi (https://github.com/fventuri/gr-rtp) Out-of-tree GNU Radio module for RTP streams
 
 Franco Venturi (https://github.com/fventuri/SDDC_FX3 SDDC FX3) firmware
 
 Franco Venturi (https://github.com/fventuri/rx888_stream)  command line utility to stream samples from RX888
+
+Tom McDermott (https://github.com/Tom-McDermott/Miscellaneous) KA9Q-radio configurations and grc
 
 
 
@@ -46,3 +48,12 @@ Franco Venturi (https://github.com/fventuri/rx888_stream)  command line utility 
 ##ka9q Talks
 
 ##N5EG Talks
+
+Tom McDermott, Getting Started with ka9q radio part 1   (https://www.youtube.com/watch?v=3UPhhbkz0Tw)
+Tom McDermott, Getting Started with ka9q radio Monitoring WWV and CHU audio using the terminal, examining signal details with gnuradio, and saving IQ signal using DigitalRF (HDF5 format), part 2   (https://www.youtube.com/watch?v=iPVvCNn0mBE&t=1322s)
+Tom McDermott, Getting Started with ka9q radio Decoders wspr, ft4, ft8, part 3   (https://www.youtube.com/watch?v=E76865qcZUo)
+Tom McDermott, Getting Started with ka9q radio Wideband Spectral Display, part 4   (https://www.youtube.com/watch?v=K5ml2SuGNSs)
+
+
+
+
