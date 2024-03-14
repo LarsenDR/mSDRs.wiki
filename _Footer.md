@@ -1,1 +1,1 @@
-**mSDRs Multi-computer Software Defined Radio system**
+**mSDRs - Multi-computer Software Defined Radio system**
