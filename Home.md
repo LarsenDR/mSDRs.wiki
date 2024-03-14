@@ -10,7 +10,7 @@ This system is design to monitor activity in the radio system as opposed to inte
 
 As an example, we are using the radio system to monitor to all wspr frequencies in the HF, decode the packet and upload them to a computer database for analysis.
 
-Parts
+## Parts
 Antenna This radio and any depends on the quality of the Antenna. For these receivers a broad-banded wire antenna usually work the best.
 
 Hardware Receiver A number of receivers can be used with the included software. However not all the receivers are suitable for scientific use for two reasons.
@@ -39,7 +39,7 @@ Important
 
 The system uses the concept of multicast, one program reads the hardware source and provide unlimited number of streams within specific sub channels to client programs. The program can provide may hundred of sub channel feeds depended on the computer and the configuration of the local network. This type of radio can create problems with WiFi network by flood the network with data, making the network unusable by other users. There are specific settings to control this behavior, But it is best separate your radio network from you WiFi network. This can be accomplished with the use of routers to divide your network into separate sub nets
 
-References
+## References
 
 
 [Resources](https://github.com/LarsenDR/mSDRs/wiki/mSDRs-Wiki)
