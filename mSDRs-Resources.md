@@ -50,6 +50,8 @@ https://youtu.be/kVY3E3e--_I?t=14416
 
 https://www.youtube.com/watch?v=7nhBFSGby2o
 
+https://youtu.be/D1LYLDGknOY?t=6
+
 ## N5EG Talks
 
 Tom McDermott, Getting Started with ka9q radio part 1   
