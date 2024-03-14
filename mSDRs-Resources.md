@@ -3,11 +3,9 @@
 
 **Tangerinesdr** (https://lists.tapr.org/mailman/listinfo/tangerinesdr_lists.tapr.org)
 
-https://hamsci.org/telecons
+**HamSci** (https://hamsci.org/get-involved)
 
-hamsci@googlegroups.com
-
-https://groups.io/g/NextGenSDRs
+**NextGenSDRs** (https://groups.io/g/NextGenSDRs)
 
 # Weekly meetings
 
@@ -15,11 +13,11 @@ https://groups.io/g/NextGenSDRs
 
 # Githubs
 
-https://github.com/ik1xpv/BBRF103
+Oscar Garcia ik1xpv Github (https://github.com/ik1xpv/BBRF103)
 
-https://github.com/ka9q/ka9q-radio
+Phil Karns ka9q Github (https://github.com/ka9q/ka9q-radio)
 
-
+Rob Robbinet AI6VN Github (
 
 
 
