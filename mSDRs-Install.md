@@ -1,7 +1,7 @@
-mSDRs Install Procedure
+
  
-David Larsen, KV0S edited this page 5 days ago · 
-# ClementineSDR Install Procedure
+David Larsen, KV0S edited this page 1 days ago · 
+# mSDRs Install Procedure
 # Overview
 The equipment and procedures to setup a radio system and contribute to the world wide databases.
 
