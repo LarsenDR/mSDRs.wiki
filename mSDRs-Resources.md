@@ -46,7 +46,7 @@ Tom McDermott (https://github.com/Tom-McDermott/Miscellaneous) KA9Q-radio config
 # Meeting presentations
 
 ## ka9q Talks
-
+https://youtu.be/kVY3E3e--_I?t=14416
 
 
 ## N5EG Talks
