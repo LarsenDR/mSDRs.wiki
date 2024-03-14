@@ -47,13 +47,20 @@ Tom McDermott (https://github.com/Tom-McDermott/Miscellaneous) KA9Q-radio config
 
 ##ka9q Talks
 
+
+
 ##N5EG Talks
 
 Tom McDermott, Getting Started with ka9q radio part 1   (https://www.youtube.com/watch?v=3UPhhbkz0Tw)
+
 Tom McDermott, Getting Started with ka9q radio Monitoring WWV and CHU audio using the terminal, examining signal details with gnuradio, and saving IQ signal using DigitalRF (HDF5 format), part 2   (https://www.youtube.com/watch?v=iPVvCNn0mBE&t=1322s)
+
 Tom McDermott, Getting Started with ka9q radio Decoders wspr, ft4, ft8, part 3   (https://www.youtube.com/watch?v=E76865qcZUo)
+
 Tom McDermott, Getting Started with ka9q radio Wideband Spectral Display, part 4   (https://www.youtube.com/watch?v=K5ml2SuGNSs)
 
+Webpages
 
+https://www.sdrutah.org/info/using_ka9q_radio.html
 
 
