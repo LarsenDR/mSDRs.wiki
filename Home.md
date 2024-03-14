@@ -46,4 +46,4 @@ Several interacting Software project complete the receiver system
 ## References
 
 
-[Resources](https://github.com/LarsenDR/mSDRs/wiki/mSDRs-Wiki)
+[Resources](https://github.com/LarsenDR/mSDRs/wiki/mSDRs-Resources)
