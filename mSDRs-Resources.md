@@ -46,9 +46,9 @@ Tom McDermott (https://github.com/Tom-McDermott/Miscellaneous) KA9Q-radio config
 # Meeting presentations
 
 ## ka9q Talks
-Phil Karn, ka9q, ka9q-radio Talk 2018 (https://youtu.be/kVY3E3e--_I?t=14416)
+Phil Karn, ka9q, ka9q-radio Talk 2021 (https://youtu.be/kVY3E3e--_I?t=14416)
 
-Phil Karn, ka9q, ka9q-radio Talk 2018 (https://www.youtube.com/watch?v=7nhBFSGby2o)
+Phil Karn, ka9q, ka9q-radio Talk March 2023 (https://www.youtube.com/watch?v=7nhBFSGby2o)
 
 Phil Karn, ka9q, ka9q-radio Talk 2018 (https://youtu.be/D1LYLDGknOY?t=6)
 
