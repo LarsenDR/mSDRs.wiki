@@ -1,6 +1,8 @@
 Welcome to the mSDRs wiki!
 
-# mSDRs is a multi-computer networked Software Defined Radio system
+# mSDRs 
+
+##is a multi-computer networked Software Defined Radio system
 
 Multi-computer networked Software Defined Radio System (mSDRs) is a connected set of hardware and software that makes a state of the art Software Defined Receiver (SDR). This name is not a clever acronym but a descriptive phrase for the radio system created.
 
