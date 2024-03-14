@@ -1,7 +1,9 @@
 
 # Lists
 
-tangerinesdr@lists.tapr.org
+**Tangerinesdr** (https://lists.tapr.org/mailman/listinfo/tangerinesdr_lists.tapr.org)
+
+https://hamsci.org/telecons
 
 hamsci@googlegroups.com
 
@@ -9,7 +11,7 @@ https://groups.io/g/NextGenSDRs
 
 # Weekly meetings
 
-https://hamsci.org/telecons
+**TangerineSDR & Hamsci weeky Zoom** (https://hamsci.org/telecons)
 
 # Githubs
 
