@@ -45,6 +45,10 @@ Dave Larsen (https://github.com/LarsenDR/mSDRs/wiki) These Wiki pages
 
 # RFC
 
+https://www.rfc-editor.org/rfc/rfc5771
+
+https://www.rfc-editor.org/rfc/rfc2365
+
 # Meeting presentations
 
 ## ka9q Talks
