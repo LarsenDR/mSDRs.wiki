@@ -6,7 +6,8 @@ The equipment and software can be a general coverage receive radio as dependent 
 
 The radio system describe here is in active develop yet stable enough to contribute to ionospheric radio propagation science. while the software will work with a receiver as simple as an RTLSDR this receiver uses USB2 which limits the bandwidth that can be captured and the basic RTLSDR does not a way to access a timing signal.
 
-## Hardware: There are several hardware receivers that can be used with the software. The two requirements for a receiver is the use of USB3 or greater and the ability to inject a timing signal. These allow the receiver to capture 1-30 mHz for the software and know the signal is correct to micro Hz.
+## Hardware: 
+There are several hardware receivers that can be used with the software. The two requirements for a receiver is the use of USB3 or greater and the ability to inject a timing signal. These allow the receiver to capture 1-30 mHz for the software and know the signal is correct to micro Hz.
 
 The current prefer radio is rx888MKII This radio meets these requirement but you must open case to a time jumper and change the pin switch to external timing signal. This usually require an addictional hole for the SMA of the timing jumper. This receiver runs hot in the provided case.
 
