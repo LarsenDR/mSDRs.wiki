@@ -1,11 +1,28 @@
 # mSDRs Recources
 
-Lists
+#Lists
 
-Githubs
+tangerinesdr@lists.tapr.org 
+hamsci@googlegroups.com
+https://groups.io/g/NextGenSDRs
 
-RFC
+#Weekly meetings
+https://hamsci.org/telecons
 
-ka9q Talks
+#Githubs
+https://github.com/ik1xpv/BBRF103
 
-N5EG Talks
+https://github.com/ka9q/ka9q-radio
+
+
+
+
+
+
+
+#RFC
+
+#Meeting presentations
+##ka9q Talks
+
+##N5EG Talks
