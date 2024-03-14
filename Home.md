@@ -32,17 +32,16 @@ This radio system run on a small Linux computer, while Raspberry Pi computer can
 ### Software 
 Several interacting Software project complete the receiver system
 
-* ka9q-radio
+* **ka9q-radio**
 
-* wsprdaemon
+* **wsprdaemon**
 
-* ka9q-web
+* **ka9q-web**
 
-* FFTW
+* **FFTW**
 
-Important
-
-The system uses the concept of multicast, one program reads the hardware source and provide unlimited number of streams within specific sub channels to client programs. The program can provide may hundred of sub channel feeds depended on the computer and the configuration of the local network. This type of radio can create problems with WiFi network by flood the network with data, making the network unusable by other users. There are specific settings to control this behavior, But it is best separate your radio network from you WiFi network. This can be accomplished with the use of routers to divide your network into separate sub nets
+> [!IMPORTANT]
+>The system uses the concept of multicast, one program reads the hardware source and provide unlimited number of streams within specific sub >channels to client programs. The program can provide may hundred of sub channel feeds depended on the computer and the configuration of the >local network. This type of radio can create problems with WiFi network by flood the network with data, making the network unusable by other >users. There are specific settings to control this behavior, But it is best separate your radio network from you WiFi network. This can be >accomplished with the use of routers to divide your network into separate sub nets
 
 ## References
 
