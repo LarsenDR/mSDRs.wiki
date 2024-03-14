@@ -35,7 +35,7 @@ Franco Venturi (https://github.com/fventuri/rx888_stream)  command line utility 
 
 Tom McDermott (https://github.com/Tom-McDermott/Miscellaneous) KA9Q-radio configurations and grc
 
-Dave Larsen (https://github.com/LarsenDR/mSDRs/wiki/mSDRs) These Wiki pages
+Dave Larsen (https://github.com/LarsenDR/mSDRs/wiki) These Wiki pages
 
 
 
