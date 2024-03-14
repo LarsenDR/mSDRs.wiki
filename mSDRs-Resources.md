@@ -46,13 +46,14 @@ Tom McDermott (https://github.com/Tom-McDermott/Miscellaneous) KA9Q-radio config
 # Meeting presentations
 
 ## ka9q Talks
-Phil Karn, ka9q, ka9q-radio Talk 2021 (https://youtu.be/kVY3E3e--_I?t=14416)
 
-Phil Karn, ka9q, ka9q-radio Talk March 2023 (https://www.youtube.com/watch?v=7nhBFSGby2o)
+Phil Karn, ka9q, ka9q-radio DCC Talk 2018 (https://youtu.be/D1LYLDGknOY?t=6)
 
-Phil Karn, ka9q, ka9q-radio Talk 2018 (https://youtu.be/D1LYLDGknOY?t=6)
+Phil Karn, ka9q, ka9q-radio DCC Talk 2021 (https://youtu.be/kVY3E3e--_I?t=14416)
 
-Phil Karn, ka9q, ka9q-radio Talk 2018 (https://youtu.be/31KjMKXDR0k?t=4144)
+Phil Karn, ka9q, ka9q-radio Club Talk March 2023 (https://www.youtube.com/watch?v=7nhBFSGby2o)
+
+Phil Karn, ka9q, ka9q-radio DCC Talk 2023 (https://youtu.be/31KjMKXDR0k?t=4144)
 
 
 
@@ -72,6 +73,6 @@ Tom McDermott, Getting Started with ka9q radio Wideband Spectral Display, part 4
 
 # Webpages
 
-https://www.sdrutah.org/info/using_ka9q_radio.html
+Clint (https://www.sdrutah.org/info/using_ka9q_radio.html) Good Information some out of date
 
 
