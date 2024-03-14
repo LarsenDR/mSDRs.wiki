@@ -1,4 +1,3 @@
-# mSDRs Recources
 
 # Lists
 
