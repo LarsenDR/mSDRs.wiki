@@ -53,6 +53,8 @@ Host Extensions for IP Multicasting (https://www.rfc-editor.org/rfc/rfc1112)
 
 Overview of the Internet Multicast Routing Architecture (https://datatracker.ietf.org/doc/html/rfc5110)
 
+IP Multicast Applications: Challenges and Solutions (https://datatracker.ietf.org/doc/html/rfc3170
+
 
 # Meeting presentations
 
