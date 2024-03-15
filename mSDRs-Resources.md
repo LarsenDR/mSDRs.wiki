@@ -47,7 +47,7 @@ Dave Larsen (https://github.com/LarsenDR/mSDRs/wiki) These Wiki pages
 
 IANA Guidelines for IPv4 Multicast Address Assignments (https://www.rfc-editor.org/rfc/rfc5771)
 
-(https://www.rfc-editor.org/rfc/rfc2365)
+Administratively Scoped IP Multicast (https://www.rfc-editor.org/rfc/rfc2365)
 
 Host Extensions for IP Multicasting (https://www.rfc-editor.org/rfc/rfc1112)
 
