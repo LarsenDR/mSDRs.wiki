@@ -1,7 +1,7 @@
 
 # Lists
 
-**ka9q-radio** (https://groups.google.com/g/ka9q-radio)
+**ka9q-radio** (  )
 
 **Tangerinesdr** (https://lists.tapr.org/mailman/listinfo/tangerinesdr_lists.tapr.org)
 
@@ -11,7 +11,7 @@
 
 # Weekly meetings
 
-**TAPR & Hamsci weeky Zoom** (https://hamsci.org/telecons)
+**TangerineSDR & Hamsci weeky Zoom** (https://hamsci.org/telecons)
 
 # Githubs
 
@@ -69,6 +69,10 @@ Phil Karn, ka9q, ka9q-radio DCC Talk 2021 (https://youtu.be/kVY3E3e--_I?t=14416)
 Phil Karn, ka9q, ka9q-radio Club Talk March 2023 (https://www.youtube.com/watch?v=7nhBFSGby2o)
 
 Phil Karn, ka9q, ka9q-radio DCC Talk 2023 (https://youtu.be/31KjMKXDR0k?t=4144)
+
+Phil Karn, ka9q, ka9q-radio DCC Talk 2024 (https://hamsci.org/sites/default/files/pages/hamsci_workshop_2024/orals/T01_Phil_Karn_KA9Q.pdf)
+
+
 
 
 
