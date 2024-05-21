@@ -1,7 +1,7 @@
 
 # Lists
 
-**ka9q-radio** (  )
+**ka9q-radio** (https://groups.google.com/g/ka9q-radio)
 
 **Tangerinesdr** (https://lists.tapr.org/mailman/listinfo/tangerinesdr_lists.tapr.org)
 
