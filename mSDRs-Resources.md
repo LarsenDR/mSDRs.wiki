@@ -1,6 +1,8 @@
 
 # Lists
 
+**ka9q-radio** (https://groups.google.com/g/ka9q-radio)
+
 **Tangerinesdr** (https://lists.tapr.org/mailman/listinfo/tangerinesdr_lists.tapr.org)
 
 **HamSci** (https://hamsci.org/get-involved)
@@ -9,7 +11,7 @@
 
 # Weekly meetings
 
-**TangerineSDR & Hamsci weeky Zoom** (https://hamsci.org/telecons)
+**TAPR & Hamsci weeky Zoom** (https://hamsci.org/telecons)
 
 # Githubs
 
