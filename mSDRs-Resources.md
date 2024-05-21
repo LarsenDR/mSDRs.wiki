@@ -70,7 +70,7 @@ Phil Karn, ka9q, ka9q-radio Club Talk March 2023 (https://www.youtube.com/watch?
 
 Phil Karn, ka9q, ka9q-radio DCC Talk 2023 (https://youtu.be/31KjMKXDR0k?t=4144)
 
-Phil Karn, ka9q, ka9q-radio DCC Talk 2024 & SDR Forum Talk Hamvention 2024 (https://hamsci.org/sites/default/files/pages/hamsci_workshop_2024/orals/T01_Phil_Karn_KA9Q.pdf)
+Phil Karn, ka9q, ka9q-radio HamSci 2024 & SDR Forum Talk Hamvention 2024 (https://hamsci.org/sites/default/files/pages/hamsci_workshop_2024/orals/T01_Phil_Karn_KA9Q.pdf)
 
 
 
